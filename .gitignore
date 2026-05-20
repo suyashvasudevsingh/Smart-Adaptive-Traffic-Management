@@ -1,0 +1,78 @@
+# ===========================
+# Video Files (too large for GitHub)
+# ===========================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+north.mp4
+south.mp4
+east.mp4
+west.mp4
+
+# ===========================
+# YOLOv8 Model Weights
+# ===========================
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ===========================
+# Virtual Environment
+# ===========================
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+*.code-workspace
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===========================
+# Logs & Temp Files
+# ===========================
+*.log
+*.tmp
+*.cache
+runs/
